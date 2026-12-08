@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -15,8 +16,6 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-
-    /* FONDO DEGRADADO */
     background: linear-gradient(135deg, #e8f5e9, #d7ccc8);
 }
 
@@ -30,12 +29,10 @@ body {
 
 .marquesina h3 {
     white-space: nowrap;
-
-    /* ANIMACIÓN CSS DE LA MARQUESINA */
     animation: mover 12s linear infinite;
 }
 
-/* ANIMACIÓN CSS: MOVIMIENTO */
+/* ANIMACIÓN CSS DE MOVIMIENTO */
 @keyframes mover {
     from { transform: translateX(100%); }
     to { transform: translateX(-100%); }
@@ -47,16 +44,13 @@ header {
     color: white;
     text-align: center;
     padding: 25px;
-
-    /* ANIMACIÓN CSS: APARICIÓN */
     animation: aparecer 2s;
-
     backdrop-filter: blur(8px);
     position: relative;
     min-height: 150px;
 }
 
-/* ANIMACIÓN CSS: EFECTO DE APARICIÓN */
+/* ANIMACIÓN CSS DE APARICIÓN */
 @keyframes aparecer {
     from { opacity: 0; }
     to { opacity: 1; }
@@ -70,15 +64,10 @@ header {
     width: 90px;
     height: 90px;
     object-fit: contain;
-
-    /* OPACIDAD DEL LOGO */
     opacity: 0.95;
-
-    /* TRANSICIÓN DEL LOGO */
     transition: 0.5s;
 }
 
-/* EFECTO HOVER DEL LOGO */
 .logo:hover {
     opacity: 1;
     transform: scale(1.08);
@@ -96,14 +85,10 @@ nav a {
     color: white;
     text-decoration: none;
     margin: 15px;
-
-    /* TRANSICIÓN DE LOS ENLACES */
     transition: 0.5s;
-
     font-weight: bold;
 }
 
-/* EFECTO HOVER DEL MENÚ HORIZONTAL */
 nav a:hover {
     color: yellow;
     opacity: 0.7;
@@ -124,45 +109,34 @@ nav a:hover {
     color: white;
     padding: 12px;
     text-decoration: none;
-
-    /* TRANSICIÓN DEL MENÚ VERTICAL */
     transition: 0.4s;
 }
 
-/* EFECTO HOVER DEL MENÚ VERTICAL */
 .menu a:hover {
     background: rgba(139, 90, 43, 0.6);
     border-radius: 8px;
     opacity: 0.8;
 }
 
-/* CONTENIDO PRINCIPAL */
+/* CONTENIDO */
 .contenido {
     margin-left: 210px;
     padding: 20px;
 }
 
-/* MARCOS CON TRANSPARENCIA Y OPACIDAD */
+/* MARCOS, TRANSPARENCIA Y OPACIDAD */
 .marco {
     background: rgba(255, 255, 255, 0.65);
     border: 2px solid rgba(222, 184, 135, 0.8);
     border-radius: 15px;
     padding: 20px;
     margin: 15px;
-
-    /* OPACIDAD DE LOS MARCOS */
     opacity: 0.88;
-
-    /* TRANSICIÓN DE LOS MARCOS */
     transition: 0.5s;
-
     backdrop-filter: blur(10px);
-
-    /* SOMBRA DE LOS MARCOS */
     box-shadow: 0 5px 15px rgba(0,0,0,0.12);
 }
 
-/* EFECTO HOVER DE LOS MARCOS */
 .marco:hover {
     opacity: 1;
     transform: scale(1.02);
@@ -177,15 +151,10 @@ nav a:hover {
     border: 3px solid rgb(212, 129, 21);
     border-radius: 10px;
     margin: 10px;
-
-    /* OPACIDAD DE LAS IMÁGENES */
     opacity: 0.8;
-
-    /* TRANSICIÓN DE LAS IMÁGENES */
     transition: 0.5s;
 }
 
-/* EFECTO HOVER DE LA GALERÍA */
 .galeria img:hover {
     transform: scale(1.1);
     opacity: 1;
@@ -200,7 +169,6 @@ form {
     backdrop-filter: blur(8px);
 }
 
-/* CAMPOS DEL FORMULARIO */
 input, select, textarea {
     width: 95%;
     padding: 10px;
@@ -210,7 +178,7 @@ input, select, textarea {
     background: rgba(255, 255, 255, 0.8);
 }
 
-/* BOTÓN DEL FORMULARIO */
+/* BOTÓN */
 button {
     background: rgba(119, 209, 96, 0.9);
     color: white;
@@ -218,12 +186,9 @@ button {
     border: none;
     border-radius: 6px;
     cursor: pointer;
-
-    /* TRANSICIÓN DEL BOTÓN */
     transition: 0.4s;
 }
 
-/* EFECTO HOVER DEL BOTÓN */
 button:hover {
     background: #26a746;
     opacity: 0.8;
@@ -234,15 +199,12 @@ button:hover {
 audio, video {
     max-width: 100%;
     border-radius: 10px;
-
-    /* OPACIDAD DEL AUDIO Y VIDEO */
     opacity: 0.9;
 }
 
-/* DISEÑO RESPONSIVO PARA CELULARES */
+/* DISEÑO RESPONSIVO */
 @media(max-width: 600px) {
 
-    /* MENÚ VERTICAL RESPONSIVO */
     .menu {
         float: none;
         width: auto;
@@ -250,24 +212,20 @@ audio, video {
         margin: 10px;
     }
 
-    /* CONTENIDO RESPONSIVO */
     .contenido {
         margin-left: 0;
         padding: 10px;
     }
 
-    /* MENÚ HORIZONTAL RESPONSIVO */
     nav a {
         display: block;
         margin: 10px;
     }
 
-    /* GALERÍA RESPONSIVA */
     .galeria img {
         width: 90%;
     }
 
-    /* LOGO RESPONSIVO */
     .logo {
         width: 65px;
         height: 65px;
@@ -275,7 +233,6 @@ audio, video {
         left: 10px;
     }
 
-    /* ENCABEZADO RESPONSIVO */
     header {
         padding-top: 85px;
     }
@@ -296,15 +253,14 @@ footer {
 
 <body>
 
-<!-- MARQUESINA: TEXTO EN MOVIMIENTO -->
+<!-- MARQUESINA -->
 <div class="marquesina">
 <h3>BIENVENIDOS A BIOEXPO DEL CETIS 128 - CIENCIA, NATURALEZA E INNOVACIÓN</h3>
 </div>
 
-<!-- ENCABEZADO DE LA PÁGINA -->
+<!-- ENCABEZADO -->
 <header>
 
-<!-- LOGO DGETI -->
 <img src="dgeti.png" alt="Logo DGETI" class="logo">
 
 <h2>BIOEXPO</h2>
@@ -314,7 +270,7 @@ footer {
 
 </header>
 
-<!-- MENÚ HORIZONTAL: ANCLAJES A LAS SECCIONES -->
+<!-- MENÚ HORIZONTAL Y ANCLAJES -->
 <nav>
 <a href="#inicio">Inicio</a>
 <a href="#informacion">Información</a>
@@ -322,7 +278,7 @@ footer {
 <a href="#registro">Registro</a>
 </nav>
 
-<!-- MENÚ VERTICAL: ANCLAJES A LAS SECCIONES -->
+<!-- MENÚ VERTICAL -->
 <div class="menu">
 <h3 style="color:white;">Menú</h3>
 <a href="#inicio">Inicio</a>
@@ -334,7 +290,7 @@ footer {
 <!-- CONTENIDO PRINCIPAL -->
 <div class="contenido">
 
-<!-- INICIO: PRIMER MARCO -->
+<!-- INICIO -->
 <section id="inicio" class="marco">
 <h2>Bienvenidos a BIOEXPO</h2>
 <p>
@@ -344,7 +300,7 @@ cultural de nuestro país.
 </p>
 </section>
 
-<!-- INFORMACIÓN: SEGUNDO MARCO -->
+<!-- INFORMACIÓN -->
 <section id="informacion" class="marco">
 <h2>¿Qué es BIOEXPO?</h2>
 <p>
@@ -353,7 +309,7 @@ las tradiciones, la historia y la riqueza cultural de distintos estados de Méxi
 </p>
 </section>
 
-<!-- DATOS: TERCER MARCO -->
+<!-- DATOS -->
 <section id="proyectos" class="marco">
 <h2>Datos</h2>
 <ol>
@@ -369,9 +325,9 @@ las tradiciones, la historia y la riqueza cultural de distintos estados de Méxi
 <h2>Galería de BIOEXPO</h2>
 
 <div class="galeria">
-<img src="stand.jpeg" alt="Stand">
-<img src="vestimenta.jpeg" alt="Vestimenta típica">
-<img src="baile.jpeg" alt="Baile regional">
+<img src="Stand.jpeg" alt="Stand">
+<img src="Vestimenta.jpeg" alt="Vestimenta típica">
+<img src="Baile.jpeg" alt="Baile regional">
 </div>
 </section>
 
@@ -381,7 +337,7 @@ las tradiciones, la historia y la riqueza cultural de distintos estados de Méxi
 <p>Reproduce nuestro audio de BIOEXPO:</p>
 
 <audio controls>
-<source src="audio.mp3" type="audio/mpeg">
+<source src="audio.mp3.mp3.mpeg" type="audio/mpeg">
 </audio>
 </section>
 
@@ -390,11 +346,11 @@ las tradiciones, la historia y la riqueza cultural de distintos estados de Méxi
 <h2>Video de BIOEXPO</h2>
 
 <video width="300" controls>
-<source src="video.mp4" type="video/mp4">
+<source src="Documento de AL.mp4" type="video/mp4">
 </video>
 </section>
 
-<!-- FORMULARIO: REGISTRO DE VISITANTES -->
+<!-- FORMULARIO DE REGISTRO -->
 <section id="registro" class="marco">
 <h2>Registro de visitantes</h2>
 
@@ -408,11 +364,13 @@ las tradiciones, la historia y la riqueza cultural de distintos estados de Méxi
 
 <label>Teléfono:</label>
 
-<!-- MÁSCARA DE TELÉFONO: SOLO 10 DÍGITOS -->
+<!-- MÁSCARA DE TELÉFONO -->
 <input type="text" id="telefono"
-maxlength="10" placeholder="10 dígitos" required
+maxlength="10"
+placeholder="10 dígitos"
 pattern="[0-9]{10}"
-title="Ingresa exactamente 10 números">
+title="Ingresa exactamente 10 números"
+required>
 
 <label>Área de interés:</label>
 <select id="area">
@@ -441,7 +399,7 @@ title="Ingresa exactamente 10 números">
 
 <script>
 
-// FUNCIÓN JAVASCRIPT DE REGISTRO
+// FUNCIÓN DE REGISTRO
 function registrar(event) {
     event.preventDefault();
 
@@ -452,7 +410,7 @@ function registrar(event) {
     "\nÁrea de interés: " + area);
 }
 
-// MÁSCARA DE TELÉFONO: PERMITE SOLAMENTE NÚMEROS
+// MÁSCARA: SOLO PERMITE NÚMEROS EN EL TELÉFONO
 document.getElementById("telefono").addEventListener("input", function() {
     this.value = this.value.replace(/[^0-9]/g, "");
 });
